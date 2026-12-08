@@ -1,0 +1,62 @@
+[
+    {
+        "No": 1,
+        "Kode": 31,
+        "Nama": "DKI Jakarta",
+        "Tahun": 2024,
+        "Luas": 660.98,
+        "Populasi": 10684900,
+        "Jumlah_Petani": 13416,
+        "Luas_Lahan_Pertanian": 498.31
+    },
+    {
+        "No": 2,
+        "Kode": 32,
+        "Nama": "Jawa Barat",
+        "Tahun": 2024,
+        "Luas": 37053.33,
+        "Populasi": 50345200,
+        "Jumlah_Petani": 3249879,
+        "Luas_Lahan_Pertanian": 1475362.09
+    },
+    {
+        "No": 3,
+        "Kode": 33,
+        "Nama": "Jawa Tengah",
+        "Tahun": 2024,
+        "Luas": 34347.43,
+        "Populasi": 37892300,
+        "Jumlah_Petani": 4218349,
+        "Luas_Lahan_Pertanian": 1554777.14
+    },
+    {
+        "No": 4,
+        "Kode": 34,
+        "Nama": "DI Yogyakarta",
+        "Tahun": 2024,
+        "Luas": 3170.64,
+        "Populasi": 3759500,
+        "Jumlah_Petani": 431133,
+        "Luas_Lahan_Pertanian": 96976.13
+    },
+    {
+        "No": 5,
+        "Kode": 35,
+        "Nama": "Jawa Timur",
+        "Tahun": 2024,
+        "Luas": 48036.84,
+        "Populasi": 41814500,
+        "Jumlah_Petani": 5676717,
+        "Luas_Lahan_Pertanian": 1616985.05
+    },
+    {
+        "No": 6,
+        "Kode": 36,
+        "Nama": "Banten",
+        "Tahun": 2024,
+        "Luas": 9352.77,
+        "Populasi": 12431400,
+        "Jumlah_Petani": 609226,
+        "Luas_Lahan_Pertanian": 299090.79
+    }
+]
